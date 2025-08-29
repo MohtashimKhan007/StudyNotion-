@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Hub - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="logo-styles.css">
+    <link rel="stylesheet" href="modal-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="logo-text">
+                <span>StudyNotion</span>
+                <span>Learn. Grow. Succeed.</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li>
+                <a href="#" class="catalog-link">Catalog</a>
+                <div class="catalog-dropdown">
+                    <a href="python-catalog.html">Python</a>
+                    <a href="web-dev-catalog.html">Web Development</a>
+                    <a href="android-dev-catalog.html">Android Development</a>
+                    <a href="blockchain-catalog.html">Blockchain</a>
+                    <a href="ai-catalog.html">Artificial Intelligence</a>
+                    <a href="devops-catalog.html">DevOps</a>
+                </div>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="login.html" class="login-btn" target="_blank">Log in</a>
+            <a href="signup.html" class="signup-btn">Sign up</a>
+        </div>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <div class="instructor-section">
+        <a href="signup.html" class="instructor-link">
+            Become an Instructor
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <section class="empower-section">
+        <div class="empower-content">
+            <div class="typing-container">
+                <div class="typing-text">
+                    Empowering Minds Through <span class="highlight">Education</span>
+                </div>
+            </div>
+            <p>Join our community of learners and educators. Access high-quality courses, interactive learning materials, and expert guidance to achieve your educational goals.</p>
+            <div class="empower-buttons">
+                <a href="#" class="learn-more-btn" data-modal="empower-modal">Learn More</a>
+                <a href="signup.html" class="book-demo-btn">Book Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="feature-image-container">
+        <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc" alt="Student learning online" class="feature-image">
+    </div>
+
+    <div class="code-section-container">
+        <div class="unlock-section">
+            <h2>Unlock your <span class="highlight">coding potential</span></h2>
+            <p>Explore our comprehensive collection of programming courses, from beginner to advanced levels. Master the latest technologies and build your career in tech.</p>
+            <div class="unlock-buttons">
+                <a href="signup.html" class="try-btn">
+                    Try it Yourself
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="learn-btn" data-modal="unlock-modal">Learn More</a>
+            </div>
+        </div>
+        <div class="code-preview">
+            <div class="code-header">
+                <span class="file-name">App.jsx</span>
+                <div class="actions">
+                    <span class="circle red"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+            </div>
+            <div class="code-content">
+                <div class="line-numbers">
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                </div>
+                <pre class="code-block"><code><span class="keyword">import</span> React, { useState } <span class="keyword">from</span> <span class="string">'react'</span>;
+
+<span class="keyword">const</span> <span class="function">CodeDemo</span> = () => {
+  <span class="keyword">const</span> [isActive, setIsActive] = <span class="function">useState</span>(false);
+
+  <span class="keyword">return</span> (
+    <span class="bracket">&lt;</span><span class="function">div</span> <span class="keyword">className</span>=<span class="string">"demo-component"</span><span class="bracket">&gt;</span>
+      <span class="bracket">&lt;</span><span class="function">h1</span><span class="bracket">&gt;</span>Welcome to React<span class="bracket">&lt;/</span><span class="function">h1</span><span class="bracket">&gt;</span>
+      <span class="bracket">&lt;</span><span class="function">button</span> <span class="keyword">onClick</span>={<span class="operator">()</span> => setIsActive(!isActive)}<span class="bracket">&gt;</span>
+        {isActive ? <span class="string">'Active'</span> : <span class="string">'Inactive'</span>}
+      <span class="bracket">&lt;/</span><span class="function">button</span><span class="bracket">&gt;</span>
+    <span class="bracket">&lt;/</span><span class="function">div</span><span class="bracket">&gt;</span>
+  );
+};</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <div class="start-coding-section">
+        <h2>Start <span class="highlight">coding in<br>seconds</span></h2>
+        <p>Go ahead, give it a try. Our hands-on learning environment means you'll be writing real code from your very first lesson.</p>
+        <div class="start-coding-buttons">
+            <a href="signup.html" class="continue-lesson-btn">
+                Continue Lesson
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#" class="learn-more-link" data-modal="coding-modal">Learn More</a>
+        </div>
+    </div>
+
+    <div class="unlock-power-section">
+        <h2>Unlock the <span class="highlight">Power of Code</span></h2>
+        <p class="subtitle">Learn to Build Anything You Can Imagine</p>
+        <div class="tabs-navigation">
+            <a href="#" class="tab-item active">Free</a>
+            <a href="#" class="tab-item">New to coding</a>
+            <a href="#" class="tab-item">Most popular</a>
+            <a href="#" class="tab-item">Skills paths</a>
+            <a href="#" class="tab-item">Career paths</a>
+        </div>
+    </div>
+
+    <div class="course-cards-section">
+        <div class="course-cards-grid">
+            <div class="course-card">
+                <div class="course-card-content">
+                    <h3>Learn HTML</h3>
+                    <p>This course covers the basic concepts of HTML including creating and structuring web pages, adding text, links, images, and more.</p>
+                    <div class="course-info">
+                        <div class="course-level">
+                            <i class="fas fa-user"></i>
+                            Beginner
+                        </div>
+                        <div class="course-lessons">
+                            <i class="fas fa-book"></i>
+                            6 Lesson
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-card-content">
+                    <h3>Learn CSS</h3>
+                    <p>This course explores advanced topics in HTML5 and CSS3, including animations, transitions, and layout techniques</p>
+                    <div class="course-info">
+                        <div class="course-level">
+                            <i class="fas fa-user"></i>
+                            Beginner
+                        </div>
+                        <div class="course-lessons">
+                            <i class="fas fa-book"></i>
+                            6 Lesson
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-card-content">
+                    <h3>Responsive Web design</h3>
+                    <p>This course teaches responsive web design techniques, allowing web pages to adapt to different devices and screen sizes</p>
+                    <div class="course-info">
+                        <div class="course-level">
+                            <i class="fas fa-user"></i>
+                            Beginner
+                        </div>
+                        <div class="course-lessons">
+                            <i class="fas fa-book"></i>
+                            6 Lesson
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="catalog-actions">
+            <a href="signup.html" class="explore-catalog-btn">
+                Explore Full Catalog
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#" class="catalog-learn-more" data-modal="catalog-modal">Learn More</a>
+        </div>
+    </div>
+
+    <div class="skills-section">
+        <h2>Get the skills you need for a <span class="highlight">job that is in demand.</span></h2>
+        <div class="skills-content">
+            <p class="skills-description">The modern StudyNotion is the dictates its own terms. Today, to be a competitive specialist requires more than professional skills.</p>
+            <a href="#" class="skills-learn-more" data-modal="skills-modal">Learn More</a>
+        </div>
+    </div>
+
+    <div class="features-stats-container">
+        <div class="features-list">
+            <div class="feature-item">
+                <div class="feature-icon blue">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Leadership</h3>
+                    <p>Fully committed to the success company</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon pink">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Responsibility</h3>
+                    <p>Students will always be our top priority</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon green">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Flexibility</h3>
+                    <p>The ability to switch is an important skills</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon yellow">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Solve the problem</h3>
+                    <p>Code your way to a solution</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1471&q=80" 
+                alt="Students collaborating" class="stats-image">
+            <div class="stats-overlay">
+                <div class="stat-item">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">250</div>
+                    <div class="stat-label">Types of Courses</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="swiss-knife-section">
+        <h2>Your swiss knife for <span class="highlight">learning any language</span></h2>
+        <p>Using spin making learning multiple languages easy. with 20+ languages realistic voice-over, progress tracking, custom schedule and more.</p>
+        <a href="#" class="learn-more-button" data-modal="language-modal">Learn More</a>
+    </div>
+
+    <section class="features-showcase">
+        <!-- Progress Tracking Card -->
+        <div class="feature-showcase-card">
+            <h3 class="feature-showcase-title">Know your progress</h3>
+            <div class="feature-showcase-content">
+                <h4>HTML</h4>
+                <div class="progress-stats">
+                    <div class="stat-box">
+                        <h4>420</h4>
+                        <p>Spin earned</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>1254</h4>
+                        <p>minutes in app</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Compare with Others Card -->
+        <div class="feature-showcase-card">
+            <h3 class="feature-showcase-title">Compare with others</h3>
+            <div class="feature-showcase-content">
+                <ul class="user-list">
+                    <li class="user-item">
+                        <div class="user-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Wade+Warren&background=4A90E2&color=fff" alt="Wade Warren">
+                        </div>
+                        <span>Wade Warren</span>
+                    </li>
+                    <li class="user-item">
+                        <div class="user-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Jane+Cooper&background=FF4081&color=fff" alt="Jane Cooper">
+                        </div>
+                        <span>Jane Cooper</span>
+                    </li>
+                    <li class="user-item">
+                        <div class="user-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Eleanor+Pena&background=4CAF50&color=fff" alt="Eleanor Pena">
+                        </div>
+                        <span>Eleanor Pena</span>
+                    </li>
+                    <li class="user-item">
+                        <div class="user-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Ralph+Edwards&background=FF9800&color=fff" alt="Ralph Edwards">
+                        </div>
+                        <span>Ralph Edwards</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Plan Lessons Card -->
+        <div class="feature-showcase-card">
+            <h3 class="feature-showcase-title">Plan your lessons</h3>
+            <div class="feature-showcase-content">
+                <div class="calendar">
+                    <div class="calendar-header">
+                        <span>December 2022</span>
+                        <div class="calendar-nav">
+                            <span>←</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-day">M</div>
+                        <div class="calendar-day">T</div>
+                        <div class="calendar-day">W</div>
+                        <div class="calendar-day">T</div>
+                        <div class="calendar-day">F</div>
+                        <div class="calendar-day">S</div>
+                        <div class="calendar-day">S</div>
+                        
+                        <div class="calendar-date">28</div>
+                        <div class="calendar-date">29</div>
+                        <div class="calendar-date">30</div>
+                        <div class="calendar-date">1</div>
+                        <div class="calendar-date">2</div>
+                        <div class="calendar-date">3</div>
+                        <div class="calendar-date">4</div>
+                        
+                        <div class="calendar-date">5</div>
+                        <div class="calendar-date">6</div>
+                        <div class="calendar-date">7</div>
+                        <div class="calendar-date">8</div>
+                        <div class="calendar-date">9</div>
+                        <div class="calendar-date active">10</div>
+                        <div class="calendar-date">11</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="become-instructor-showcase">
+        <div class="instructor-showcase-content">
+            <div class="instructor-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                     alt="Instructor" class="instructor-image">
+                <div class="image-overlay"></div>
+            </div>
+            <div class="instructor-text-content">
+                <h2>Become an <span class="highlight">instructor</span></h2>
+                <p>Instructors from around the world teach millions of students on StudyNotion. We provide the tools and skills to teach what you love.</p>
+                <a href="signup.html" class="start-teaching-btn">
+                    Start Teaching Today
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <h2>Reviews from other learners</h2>
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar">
+                        <span>UU</span>
+                    </div>
+                    <div class="reviewer-details">
+                        <h3>undefined undefined</h3>
+                        <p>Master Assembly Language In One Course | 2023</p>
+                    </div>
+                </div>
+                <p class="review-text">feeling sad for Saikat</p>
+                <div class="rating">
+                    <span class="rating-score">5.0</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar">
+                        <span>HM</span>
+                    </div>
+                    <div class="reviewer-details">
+                        <h3>husain millwala</h3>
+                        <p>Learn Next.js in one month</p>
+                    </div>
+                </div>
+                <p class="review-text">hi</p>
+                <div class="rating">
+                    <span class="rating-score">5.0</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar">
+                        <span>KG</span>
+                    </div>
+                    <div class="reviewer-details">
+                        <h3>Krishna Gupta</h3>
+                        <p>Dot Batch MERN Stack</p>
+                    </div>
+                </div>
+                <p class="review-text">bawal chiz hai be</p>
+                <div class="rating">
+                    <span class="rating-score">5.0</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar">
+                        <span>KG</span>
+                    </div>
+                    <div class="reviewer-details">
+                        <h3>Krishna Gupta</h3>
+                        <p>Learn Next.js in one month</p>
+                    </div>
+                </div>
+                <p class="review-text">tu chiz badi hai mst mst</p>
+                <div class="rating">
+                    <span class="rating-score">5.0</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-section company-info">
+                <img src="https://studynotion.tech/assets/Logo/Logo-Full-Light.png" alt="StudyNotion" class="footer-logo">
+                <p>Empowering students with effective learning tools and quality education.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Chart Sheet</a></li>
+                    <li><a href="#">Code challenges</a></li>
+                    <li><a href="#">Docs</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Videos</a></li>
+                    <li><a href="#">Workspaces</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Plans</h4>
+                <ul>
+                    <li><a href="#">Paid memberships</a></li>
+                    <li><a href="#">For students</a></li>
+                    <li><a href="#">Business solutions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">Forums</a></li>
+                    <li><a href="#">Chapters</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+                <p class="copyright">Made with <i class="fas fa-heart"></i> © 2024 StudyNotion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlays -->
+    <div class="modal-overlay" id="empower-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Empowering Minds Through Education</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>At StudyNotion, we believe in the transformative power of education. Our platform is designed to provide:</p>
+                <ul>
+                    <li>Access to high-quality courses from industry experts</li>
+                    <li>Interactive learning materials and hands-on projects</li>
+                    <li>Personalized learning paths tailored to your goals</li>
+                    <li>24/7 support from our dedicated team</li>
+                    <li>Community-driven learning environment</li>
+                </ul>
+                <p>Join our growing community of learners and start your journey to success today!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="unlock-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Unlock Your Coding Potential</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>Our comprehensive programming courses cover:</p>
+                <ul>
+                    <li>Web Development (HTML, CSS, JavaScript, React)</li>
+                    <li>Mobile App Development (Android, iOS)</li>
+                    <li>Backend Development (Python, Node.js)</li>
+                    <li>Database Management (SQL, MongoDB)</li>
+                    <li>Cloud Computing (AWS, Azure)</li>
+                </ul>
+                <p>Start with our free courses and progress to advanced topics at your own pace.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="coding-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Start Coding in Seconds</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>Our interactive coding environment offers:</p>
+                <ul>
+                    <li>Real-time code execution</li>
+                    <li>Instant feedback on your code</li>
+                    <li>Step-by-step tutorials</li>
+                    <li>Practice exercises and challenges</li>
+                    <li>Code snippets and examples</li>
+                </ul>
+                <p>No setup required - start coding right in your browser!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="catalog-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Explore Our Full Catalog</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>Our extensive course catalog includes:</p>
+                <ul>
+                    <li>200+ courses across various domains</li>
+                    <li>Regular updates with new content</li>
+                    <li>Industry-relevant projects</li>
+                    <li>Expert-led instruction</li>
+                    <li>Flexible learning schedules</li>
+                </ul>
+                <p>Browse our catalog to find the perfect course for your learning journey.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="skills-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">In-Demand Skills</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>We focus on teaching skills that are highly valued in today's job market:</p>
+                <ul>
+                    <li>Programming and Development</li>
+                    <li>Data Science and Analytics</li>
+                    <li>Cloud Computing</li>
+                    <li>Cybersecurity</li>
+                    <li>Artificial Intelligence and Machine Learning</li>
+                </ul>
+                <p>Our courses are designed in collaboration with industry experts to ensure relevance.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="language-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Language Learning Features</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>Our language learning platform offers:</p>
+                <ul>
+                    <li>20+ languages with native speaker audio</li>
+                    <li>Interactive pronunciation practice</li>
+                    <li>Progress tracking and analytics</li>
+                    <li>Customizable learning schedules</li>
+                    <li>Gamified learning experience</li>
+                </ul>
+                <p>Start learning any language today with our comprehensive platform!</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Modal functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const modalTriggers = document.querySelectorAll('[data-modal]');
+            const modals = document.querySelectorAll('.modal-overlay');
+            const closeButtons = document.querySelectorAll('.close-modal');
+
+            // Open modal
+            modalTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const modalId = this.getAttribute('data-modal');
+                    document.getElementById(modalId).classList.add('modal-visible');
+                });
+            });
+
+            // Close modal
+            closeButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.closest('.modal-overlay').classList.remove('modal-visible');
+                });
+            });
+
+            // Close modal when clicking outside
+            modals.forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        this.classList.remove('modal-visible');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html> 
